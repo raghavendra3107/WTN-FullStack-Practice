@@ -1,0 +1,1 @@
+# Capstone Course Service\nSee verified runnable microservice at `../../Day-09-Eureka-Spring-Cloud/course-service/` (`:8082`) and integrated endpoint `/api/courses` in `../student-service/` (`:8095`).\n
