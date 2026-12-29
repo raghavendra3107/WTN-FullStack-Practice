@@ -21,7 +21,6 @@
 | `Day-11-Circuit-Breaker-Resilience4J/` | Resilience4J (`CLOSED` → `OPEN` → `HALF_OPEN`) | `screenshots/resilience4j-output.png` |
 | `Day-12-Apache-Kafka/` | Kafka (`student-events`) via `@EmbeddedKafka` | `screenshots/kafka-events-output.png` |
 | `Day-13-GenAI-Backend-Evaluation/` | GenAI Test Cases, Debugging, SQL, Code Review | `screenshots/genai-evaluation-summary.png` |
-| `Backend-Mini-Project/` | Backend Microservices Architecture Index | — |
 
 ### 2. Frontend — React JS & Node.js
 | Folder | Topic | Screenshot(s) |
@@ -50,7 +49,7 @@
 | `Day-32-Angular-Forms/` | Template-Driven & Reactive Forms Validation | `screenshots/angular-forms-output.png` |
 | `Day-33-Angular-Material-MiniProject/` | Angular Material Dashboard (`MatTable`, `MatPaginator`, etc.) | `screenshots/angular-material-dashboard.png` |
 
-### 4. End-to-End Capstone Project
+### 4. End-to-End Mini Project
 | Folder | Highlights | Screenshot(s) |
 |---|---|---|
-| `Capstone-Project/` | React 18 JWT UI + Spring Security HS256 JWT + RBAC (`ADMIN`/`FACULTY`/`STUDENT`) + MySQL schema + Docs | `screenshots/capstone-jwt-rbac-output.png`, `screenshots/capstone-login-ui.png`, `screenshots/capstone-dashboard-ui.png` |
+| `Mini-Project/` | React 18 JWT UI + Spring Security HS256 JWT + RBAC (`ADMIN`/`FACULTY`/`STUDENT`) + Microservices + MySQL schema + Docs | `screenshots/mini-project-jwt-rbac-output.png`, `screenshots/mini-project-login-ui.png`, `screenshots/mini-project-dashboard-ui.png` |

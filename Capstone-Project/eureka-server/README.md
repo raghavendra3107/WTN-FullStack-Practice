@@ -1,1 +1,0 @@
-# Capstone Eureka Discovery Server\nSee verified runnable Eureka Server at `../../Day-09-Eureka-Spring-Cloud/eureka-server/` (`:8761`).\n
